@@ -33,7 +33,7 @@ const Footer: React.FC = () => {
           <div className="lg:col-span-1">
             <Link to="/" className="flex items-center gap-2 mb-4">
               <div className="w-10 h-10 rounded-xl flex items-center justify-center">
-                <img src="/public/logotransparent.png" alt="Logo" className="w-full h-full object-contain" />
+                <img src="/logotransparent.png" alt="Logo" className="w-full h-full object-contain" />
               </div>
               <span className="font-display font-bold text-xl text-background">
                 Meli<span className="text-primary">Website</span>

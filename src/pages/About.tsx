@@ -95,7 +95,7 @@ const About: React.FC = () => {
               <div className="relative animate-fade-in" style={{ animationDelay: '0.2s' }}>
                 <div className="bg-card rounded-2xl p-8 border border-border shadow-card">
                   <div className="w-20 h-20 flex items-center justify-center mb-6">
-                    <img src="../../public/logotransparent.png" alt="" className='w-full h-full object-contain'/>
+                    <img src="/logotransparent.png" alt="" className='w-full h-full object-contain'/>
                   </div>
                   <h3 className="font-display text-2xl font-bold mb-3">MeliWebsite</h3>
                   <p className="text-muted-foreground">

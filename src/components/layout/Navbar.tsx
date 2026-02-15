@@ -82,7 +82,7 @@ const Navbar: React.FC = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
             <div className="w-10 h-10 flex items-center justify-center transition-transform group-hover:scale-110">
-              <img src="/public/logotransparent.png" alt="Logo" className="w-full h-full object-contain" />
+              <img src="/logotransparent.png" alt="Logo" className="w-full h-full object-contain" />
             </div>
             <span className="font-display font-bold text-xl text-foreground">
               Meli<span className="text-primary">Website</span>
